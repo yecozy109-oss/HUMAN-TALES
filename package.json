@@ -1,0 +1,27 @@
+{
+  "name": "human-tales",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Human Tales: browser VR game prototype. Desktop game (migrated from the Claude Artifact demo) plus WebXR support for Meta Quest 3 (Enter VR button, interim thumbstick locomotion, controller-driven arms and headset interaction).",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node tests/run.mjs",
+    "test:static": "node tests/static-check.mjs",
+    "test:browser": "node tests/browser/run.mjs",
+    "test:all": "node tests/static-check.mjs && node tests/run.mjs && node tests/xr/run.mjs && node tests/xr/mutations.mjs && node tests/browser/run.mjs",
+    "test:xr": "node tests/xr/run.mjs && node tests/xr/mutations.mjs"
+  },
+  "dependencies": {
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0"
+  }
+}
